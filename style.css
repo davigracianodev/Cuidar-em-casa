@@ -14,9 +14,15 @@
   line-height: 1;
 }
 
+.carousel-inner{
+  height: 700px;
+}
 .card {
   border-color: #dbe5e8;
   border-radius: 0.75rem;
+}
+.card-body{
+  padding: 0.75rem 0.9rem;
 }
 .logo{
   height: 50px;
