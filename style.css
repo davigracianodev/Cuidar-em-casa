@@ -15,7 +15,8 @@
 }
 
 .carousel-inner{
-  height: 700px;
+   max-width: 500px;
+  margin: 0 auto;
 }
 .card {
   border-color: #dbe5e8;
